@@ -1,9 +1,10 @@
-cff-version: 1.2.0
+
+cff-version: "1.2.0"
 
 message: >-
-  If you use the software, implementation, or experimental results
-  provided in this repository, please cite the archived software
-  release and the associated research paper.
+  If you use this software, implementation, or experimental
+  results, please cite the archived software release and
+  the associated research paper.
 
 title: >-
   Reliability-Aware Multi-View Forensic Evidence Synthesis
@@ -14,69 +15,87 @@ type: software
 authors:
   - family-names: "Rokaya"
     given-names: "Mahmoud"
+    affiliation: "Taif University"
 
   - family-names: "Ghaben"
     given-names: "Ayman"
+    affiliation: "Amman Arab University"
 
   - family-names: "Haj Qasem"
     given-names: "Mais"
+    affiliation: "Amman Arab University"
 
   - family-names: "Ibrahim"
     given-names: "Dyala"
-
-  - family-names: "Alyanbaawi"
-    given-names: "Ashraf"
-
-  - family-names: "Almars"
-    given-names: "Abdulqader M."
+    affiliation: "Middle East University"
 
   - family-names: "Elmarhomy"
     given-names: "Ghada"
+    affiliation: "Taibah University"
+
+  - family-names: "Alyanbaawi"
+    given-names: "Ashraf"
+    affiliation: "Taibah University"
+
+  - family-names: "Almars"
+    given-names: "Abdulqader M."
+    affiliation: "Northern Border University"
+
+  - family-names: "Khedr"
+    given-names: "Walid I."
+    affiliation: "Taibah University"
+
+  - family-names: "Gad"
+    given-names: "Ibrahim"
+    affiliation: "Tanta University"
 
   - family-names: "Atlam"
     given-names: "Elsayed"
+    affiliation: "Taibah University"
 
-version: "1.0.0"
+version: "1.0.1"
 
-# Replace with the actual publication date of the software release.
-date-released: "2026-10-24"
+date-released: "2026-12-29"
 
-# Replace USERNAME with the actual GitHub account or organization.
-repository-code: >-
-  https://github.com/USERNAME/Reliability-Aware-Multi-View-Forensic-Evidence-Synthesis
+repository-code: "https://github.com/mahmoudrokaya/Reliability-Aware-Multi-View-Forensic-Evidence-Synthesis"
 
 abstract: >-
-  This repository provides the source code, implementation,
-  experimental workflows, and reproducibility materials associated
-  with the study "Reliability-Aware Multi-View Forensic Evidence
-  Synthesis for Network Intrusion Investigation."
+  This repository provides the source code, experimental
+  workflows, and reproducibility materials associated with
+  the research paper "Quality-Guided Fusion of Semantic
+  Network-Flow Views for Forensic Intrusion Analysis."
 
-  The proposed framework transforms network-flow observations into
-  six complementary semantic evidence views representing volume,
-  temporal, transport, flags-and-errors, directional, and general
-  characteristics. It introduces Forensic Evidence Reliability
-  Fusion (FERF), which combines validation-selected global view
-  importance with record-specific integrity, information-quality,
-  and temporal-reliability indicators.
+  The proposed framework transforms network-flow observations
+  into six complementary semantic evidence views representing
+  volume, temporal, transport, flags-and-errors, directional,
+  and general characteristics.
+
+  Forensic Evidence Reliability Fusion (FERF) combines
+  validation-selected global view importance with
+  record-specific integrity, information-quality, and
+  temporal-reliability indicators.
 
   The framework distinguishes fused attack probability from
   investigation confidence and supports structured forensic
-  reporting with traceable evidence contributions and provenance
-  information.
+  reporting with traceable evidence contributions and
+  provenance information.
 
-  The research evaluates the framework using CICIDS2017 and
-  CSE-CIC-IDS2018. The experimental methodology includes conventional
+  Four public benchmarks were considered: CICIDS2017,
+  CSE-CIC-IDS2018, UNSW-NB15, and BoT-IoT. Complete
+  quantitative evaluation was conducted on CICIDS2017
+  and CSE-CIC-IDS2018.
+
+  The experimental methodology includes conventional
   machine-learning baselines, semantic multi-view analysis,
   component-wise ablation, controlled evidence degradation,
-  cross-dataset evaluation, repeated stratified cross-validation,
-  statistical significance testing, and computational-efficiency
-  and scalability assessments.
+  cross-dataset evaluation, repeated stratified
+  cross-validation, statistical significance testing,
+  computational efficiency, and scalability assessments.
 
-  The repository is intended to support reproducibility,
-  independent evaluation, and further research into reliability-aware
-  digital forensic evidence analysis. Original benchmark datasets
-  are not redistributed. Dataset access information and preparation
-  instructions are provided separately.
+  The repository supports reproducibility, independent
+  evaluation, and further research into reliability-aware
+  digital forensic evidence analysis. Original benchmark
+  datasets are not redistributed.
 
 keywords:
   - "digital forensics"
@@ -92,5 +111,4 @@ keywords:
   - "reproducible research"
   - "machine learning"
 
-# Use MIT only if the repository is actually distributed under MIT.
 license: "MIT"
